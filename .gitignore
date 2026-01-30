@@ -1,0 +1,60 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.log
+
+# === Virtual environments ===
+.venv/
+venv/
+ENV/
+env/
+.conda/
+pip-wheel-metadata/
+
+# === PyCharm / IntelliJ ===
+.idea/
+*.iml
+
+# === VS Code ===
+.vscode/
+
+# === OS files ===
+.DS_Store
+Thumbs.db
+
+# === Env / secrets ===
+.env
+.env.*
+*.pem
+*.key
+
+# === Project outputs ===
+interview_log.json
+interview_log*.json
+logs/
+output/
+outputs/
+artifacts/
+
+# === Notebooks ===
+.ipynb_checkpoints/
+
+# === Build / packaging ===
+build/
+dist/
+*.egg-info/
+.eggs/
+MANIFEST
+
+# === Local DB / temp ===
+*.sqlite3
+*.db
+tmp/
+temp/
