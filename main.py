@@ -53,6 +53,7 @@ def main() -> None:
     state = InterviewState(
         candidate_name=args.name,
         position=args.position,
+        candidate_self_grade=args.grade,
         experience=args.experience,
     )
 
@@ -60,6 +61,7 @@ def main() -> None:
         f"[b]Multi-Agent Interview Coach[/b]\n"
         f"Position: {state.position}\n"
         f"Experience: {state.experience}\n\n"
+        f"Self-grade: {state.candidate_self_grade or 'N/A'}\n"
         f"Команда остановки: 'Стоп интервью' / 'Стоп игра. Давай фидбэк.'",
         title="Start",
     ))
